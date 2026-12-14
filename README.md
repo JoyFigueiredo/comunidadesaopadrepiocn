@@ -12,13 +12,13 @@ A Comunidade São Padre Pio busca utilizar a tecnologia para aproximar as pessoa
 
 ## 💻 Nossos projetos
 
-### 📖 Salmo do Dia
+### 📖 Mensagem
 
 Um projeto desenvolvido para facilitar o acesso diário à Palavra de Deus.
 
 Por meio de um QR Code, qualquer pessoa pode acessar uma página com o salmo do dia, de forma simples e rápida.
 
-**[📖 ACESSE O SALMO DO DIA](https://comunidadesaopadrepiocn.github.io/salmo-do-dia)**
+**[📖 ACESSE A MENSAGEM DO DIA](https://comunidadesaopadrepiocn.github.io/salmo-do-dia)**
 
 ---
 
